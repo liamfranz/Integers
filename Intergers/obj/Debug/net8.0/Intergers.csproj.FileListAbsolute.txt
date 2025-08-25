@@ -1,0 +1,14 @@
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.AssemblyInfoInputs.cache
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.AssemblyInfo.cs
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.csproj.CoreCompileInputs.cache
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\bin\Debug\net8.0\Intergers.exe
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\bin\Debug\net8.0\Intergers.deps.json
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\bin\Debug\net8.0\Intergers.runtimeconfig.json
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\bin\Debug\net8.0\Intergers.dll
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\bin\Debug\net8.0\Intergers.pdb
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.dll
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\refint\Intergers.dll
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.pdb
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\Intergers.genruntimeconfig.cache
+C:\Users\RC_Student_lab\source\repos\Structured PROG.23.07.2025\Intergers\obj\Debug\net8.0\ref\Intergers.dll
